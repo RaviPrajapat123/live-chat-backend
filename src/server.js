@@ -36,7 +36,7 @@ await app.ready();
 
 const io = new Server(app.server, {
     cors: {
-        origin: process.env.CLIENT_URL || "*",
+        origin:  "*",
         credentials: true
     }
 });
